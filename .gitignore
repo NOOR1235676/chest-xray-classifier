@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+dataset/
+*.log
+.streamlit/secrets.toml
+
+# Keep model file (uncomment if model is too large for GitHub - use Git LFS instead)
+# *.keras
+# *.h5
