@@ -122,15 +122,12 @@ This application is intended **for research and educational purposes only**. It 
 
 Contributions, issues, and feature requests are welcome. Open an issue first to discuss any major changes.
 
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
-**Jawwad Hussain**
+**NOOR UL EMAN **
 MS Artificial Intelligence • Air University, Islamabad
-CEO at Spiral Lab
+
 
 - [LinkedIn](https://linkedin.com/in/yourprofile)
 - [GitHub](https://github.com/yourusername)
